@@ -1,0 +1,9 @@
+pyproject.toml
+src/pyclean/__init__.py
+src/pyclean/formatters.py
+src/pyclean.egg-info/PKG-INFO
+src/pyclean.egg-info/SOURCES.txt
+src/pyclean.egg-info/dependency_links.txt
+src/pyclean.egg-info/requires.txt
+src/pyclean.egg-info/top_level.txt
+tests/test_formatters.py
